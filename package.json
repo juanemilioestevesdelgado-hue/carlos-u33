@@ -9,5 +9,9 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "firebase": "^12.12.1",
+    "xlsx": "^0.18.5"
+  }
 }

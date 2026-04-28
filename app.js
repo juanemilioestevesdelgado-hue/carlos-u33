@@ -14,15 +14,15 @@ import {
     arrayRemove
 } from "firebase/firestore";
 
-// Firebase configuration for 5ta Brigada
+// Firebase configuration for U33
 const firebaseConfig = {
-    apiKey: "AIzaSyBpGkDT1Fz-XqY_H7clwtHYiwyeCsWvrQk",
-    authDomain: "inventario-5ta-brigada.firebaseapp.com",
-    projectId: "inventario-5ta-brigada",
-    storageBucket: "inventario-5ta-brigada.firebasestorage.app",
-    messagingSenderId: "903523003246",
-    appId: "1:903523003246:web:bd4cbd336d7f01ac46ef7f",
-    measurementId: "G-LFWZTZFGRR"
+    apiKey: "AIzaSyC22AzZSrdX7t36mI-djm3DlThPA24pGkw",
+    authDomain: "carlos-u33-6060b.firebaseapp.com",
+    projectId: "carlos-u33-6060b",
+    storageBucket: "carlos-u33-6060b.firebasestorage.app",
+    messagingSenderId: "656200789689",
+    appId: "1:656200789689:web:254a4e9dc344aa1c74b568",
+    measurementId: "G-10SSCX3K78"
 };
 
 const app = initializeApp(firebaseConfig);
@@ -37,7 +37,7 @@ const db = getFirestore(app);
 const IMGBB_API_KEY = "6f61e5ee8f8afa155a55c439b13602e5";
 
 let reviewedCount = 0;
-let currentUnit = "5ta Brigada";
+let currentUnit = "U33";
 let currentCollection = "inventory";
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -1441,7 +1441,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 if (items.length === 0) {
                     if (intent.greet) {
                         const cats = [...new Set(currentInventoryData.map(i => (i.descripcion||'').split(' ')[0]))].slice(0,8).join(', ');
-                        return `¡Hola ${inventariador || 'Bombero'}! 👋 Soy el Cerebro Logístico 5ta Brigada.\n\nPuedo ayudarte con:\n  🔍 Búsquedas: "cuántos pitones hay", "busca escaleras"\n  📊 Análisis: "clasifica los tramos", "analiza el inventario"\n  📄 Reportes: "descarga el PDF", "exportar Excel"\n  🗺️ Ubicaciones: "dónde están los cascos"\n\nEquipos disponibles en esta unidad: ${cats}... ¿Qué necesitas? 🚒`;
+                        return `¡Hola ${inventariador || 'Bombero'}! 👋 Soy el Cerebro Logístico U33.\n\nPuedo ayudarte con:\n  🔍 Búsquedas: "cuántos pitones hay", "busca escaleras"\n  📊 Análisis: "clasifica los tramos", "analiza el inventario"\n  📄 Reportes: "descarga el PDF", "exportar Excel"\n  🗺️ Ubicaciones: "dónde están los cascos"\n\nEquipos disponibles en esta unidad: ${cats}... ¿Qué necesitas? 🚒`;
                     }
                     return null;
                 }

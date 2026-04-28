@@ -35,6 +35,6 @@ for (let i = 1; i < data.length; i++) {
 }
 
 // Generate data.js content
-const jsContent = `export const inventoryData = ${JSON.stringify(items, null, 4)};`;
+const jsContent = `export const fullInventory = ${JSON.stringify(items, null, 4)};`;
 fs.writeFileSync('data.js', jsContent);
 console.log('data.js updated with ' + items.length + ' items.');

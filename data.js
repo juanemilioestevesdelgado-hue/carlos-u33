@@ -1,4 +1,4 @@
-export const inventoryData = [
+export const fullInventory = [
     {
         "codigo": "13807",
         "sicafi": "",
